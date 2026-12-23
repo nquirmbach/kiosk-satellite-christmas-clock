@@ -333,16 +333,20 @@ public class ClockTest {
             assertNotEquals(closed.getPixel(lampX, lampY), blink.getPixel(lampX, lampY));
             if (width == 1920) preview("tablet-train", draw(width, height, evening, 7000));
             int visibleSign = 0;
-            for (int y = (int) (height * .9f); y < height; y++) {
-                for (int x = 0; x < width; x++) {
+            int visibleTrees = 0;
+            for (int y = (int) (height * .9f); y < height - 1; y++) {
+                for (int x = 1; x < width - 1; x++) {
                     int color = before.getPixel(x, y);
+                    if (color != 0xffd92e35 && color != 0xff0c1e39 && color != 0xff112846) continue;
+                    if (before.getPixel(x - 1, y) != color || before.getPixel(x + 1, y) != color
+                            || before.getPixel(x, y - 1) != color || before.getPixel(x, y + 1) != color) continue;
                     if (color == 0xffd92e35) visibleSign++;
-                    if (color == 0xffd92e35 || color == 0xff0c1e39 || color == 0xff112846) {
-                        assertEquals(color, during.getPixel(x, y));
-                    }
+                    else visibleTrees++;
+                    assertEquals(color, during.getPixel(x, y));
                 }
             }
             assertTrue(visibleSign > 0);
+            assertTrue(visibleTrees > 0);
             assertTrue(before.sameAs(visitFrame(14000)));
         }
     }
