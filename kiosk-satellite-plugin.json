@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "apiVersion": 1,
+  "id": "christmas-clock",
+  "name": "Christmas Clock",
+  "version": "1.0.0",
+  "minAppVersion": "2026.10.35",
+  "minAndroidSdk": 24,
+  "entryClass": "io.github.nquirmbach.christmasclock.ChristmasClockPlugin",
+  "description": "A snowy village with a day and night sky, six surprise animations, a fixed 24-hour clock and an optional date. Drawn locally without a WebView.",
+  "author": "nquirmbach",
+  "license": "Apache-2.0",
+  "capabilities": ["screensaver"],
+  "settings": [
+    {
+      "key": "stacked",
+      "title": "Stack hours above minutes",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "key": "showDate",
+      "title": "Show weekday and date",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "commands": []
+}

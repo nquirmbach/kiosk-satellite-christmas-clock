@@ -1,0 +1,8 @@
+/.ks-sdk/
+/.android-sdk/
+/dist/
+/target/
+__pycache__/
+.DS_Store
+.idea/
+*.iml
