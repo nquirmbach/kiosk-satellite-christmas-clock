@@ -14,7 +14,15 @@ The first surprise appears after 15 to 35 seconds. Each animation ends before a 
 
 ## Installation
 
-Once a stable release is available, open **Settings > Plugin Manager** in Kiosk Satellite or Remote Admin:
+### Install in Kiosk Satellite
+
+Open Christmas Clock in your Kiosk Satellite to review the plugin and its permissions before installing.
+
+[![Install in Kiosk Satellite](https://kiosksatellite.com/img/badges/plugin-add.svg)](https://kiosksatellite.com/redirect/plugin/?repository=nquirmbach/kiosk-satellite-christmas-clock)
+
+### Manual
+
+Open **Settings > Plugin Manager** in Kiosk Satellite or Remote Admin:
 
 1. Enable plugins, choose **Add plugin** and paste `https://github.com/nquirmbach/kiosk-satellite-christmas-clock`.
 2. Choose **Preview**, review the code and permissions, then select **Trust and install** if you trust the plugin. Enable **Christmas Clock**.
