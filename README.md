@@ -2,6 +2,11 @@
 
 A native [Kiosk Satellite](https://kiosksatellite.com/) screensaver for Android wall displays. A fixed 24-hour clock sits above a snowy village. Two layers of snow drift past the houses and fade away near the digits. The scene adapts to portrait, landscape and the narrower space next to Now Playing.
 
+<p align="center">
+  <img src="docs/screenshots/portrait.webp" width="23%" alt="Stacked hours and minutes during a daytime snowstorm with frost around the edges">
+  <img src="docs/screenshots/landscape.webp" width="73%" alt="Single-line clock and German date above a Christmas train crossing the village at night">
+</p>
+
 Requires Android 7.0 (API 24) or newer and Kiosk Satellite 2026.10.35 or newer. The plugin only requests `screensaver`. It reads the device time and locale, draws everything locally and sends no data anywhere. It needs no WebView, Home Assistant connection or network access at runtime.
 
 ## A winter day

@@ -33,8 +33,14 @@ def verify():
     if package.with_suffix(".zip.sha256").read_text().strip() != f"{checksum}  {package.name}":
         raise SystemExit("Incorrect release checksum")
     with zipfile.ZipFile(package) as archive:
-        if sorted(archive.namelist()) != ["LICENSE", "kiosk-satellite-plugin.json", "plugin.jar"]:
+        if sorted(archive.namelist()) != ["LICENSE", "assets/icon.png", "kiosk-satellite-plugin.json", "plugin.jar"]:
             raise SystemExit("Unexpected package contents")
+        if manifest.get("icon") != "icon.png":
+            raise SystemExit("Manifest must reference icon.png")
+        icon = archive.read("assets/icon.png")
+        if (len(icon) > 256 * 1024 or not icon.startswith(b"\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR")
+                or icon[16:24] != struct.pack(">II", 256, 256)):
+            raise SystemExit("Expected a 256 x 256 PNG icon of at most 256 KiB")
         if archive.read("kiosk-satellite-plugin.json") != manifest_bytes:
             raise SystemExit("Release and packaged manifests differ")
         if max(package.stat().st_size, sum(f.file_size for f in archive.infolist())) > 4 * 1024 * 1024:

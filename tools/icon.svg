@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <clipPath id="tile"><rect width="256" height="256" rx="56"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#0a1b43"/>
+      <stop offset=".62" stop-color="#285984"/>
+      <stop offset="1" stop-color="#9ec9ef"/>
+    </linearGradient>
+    <linearGradient id="brass" x2=".35" y2="1">
+      <stop stop-color="#fff2ad"/>
+      <stop offset=".45" stop-color="#ffcb60"/>
+      <stop offset="1" stop-color="#ed8034"/>
+    </linearGradient>
+    <linearGradient id="fir" x2=".85" y2=".55">
+      <stop stop-color="#26d3a2"/>
+      <stop offset="1" stop-color="#006356"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#ffc450" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#ffc450" stop-opacity="0"/>
+    </radialGradient>
+    <path id="spark" d="M0-11Q1-1 9 0Q1 1 0 11Q-1 1-9 0Q-1-1 0-11" fill="#fff4c1"/>
+    <path id="marks" d="M0-55V-48M0 48V55M-55 0H-48M48 0H55"/>
+  </defs>
+  <g clip-path="url(#tile)">
+    <path fill="url(#sky)" d="M0 0H256V256H0Z"/>
+    <path fill="#9dc1e7" d="M0 198Q52 173 119 193T256 181V256H0Z"/>
+    <path fill="#e2f3ff" d="M0 202Q56 183 122 201T256 189V256H0Z"/>
+    <g fill="#deefff">
+      <circle cx="20" cy="87" r="3"/><circle cx="66" cy="30" r="3"/>
+      <circle cx="112" cy="20" r="2"/><circle cx="161" cy="42" r="3.4"/>
+      <circle cx="193" cy="22" r="2"/><circle cx="233" cy="71" r="3.5"/>
+      <circle cx="228" cy="114" r="2"/><circle cx="245" cy="148" r="3.4"/>
+      <circle cx="14" cy="163" r="2"/><circle cx="219" cy="42" r="2"/>
+    </g>
+    <use href="#spark" x="33" y="50"/>
+    <use href="#spark" x="137" y="29" transform="translate(27 6) scale(.8)"/>
+    <g transform="translate(100 128)">
+      <circle r="82" cy="6" fill="#0d2847"/>
+      <circle r="80" fill="url(#brass)"/>
+      <circle r="67" fill="#152a4c"/>
+      <circle r="62" fill="#fff8df"/>
+      <g stroke="#203655" stroke-width="7" stroke-linecap="round" fill="none">
+        <use href="#marks"/>
+        <use href="#marks" transform="rotate(30)" stroke-width="4"/>
+        <use href="#marks" transform="rotate(60)" stroke-width="4"/>
+        <path d="M-27-17 0 0 34-30" stroke-width="12"/>
+      </g>
+      <circle r="10" fill="#c72a37"/>
+      <circle r="4" fill="#ffe2a0"/>
+      <path fill="#c5e1f7" d="M-68-39Q-40-90 12-80Q32-78 44-67Q51-59 39-56Q25-58 20-55Q9-53 2-59Q-3-65-17-57Q-25-51-35-51Q-46-53-58-39Q-67-29-68-39"/>
+      <path fill="#fff" d="M-68-40Q-49-81-6-84Q22-86 43-68Q49-60 37-61L21-60Q13-56 5-63Q-3-69-18-61Q-28-55-38-55Q-48-56-62-41Z"/>
+    </g>
+    <path fill="#fff" d="M0 203Q39 190 82 204Q145 223 256 199V256H0Z"/>
+    <ellipse cx="177" cy="225" rx="53" ry="7" fill="#c4dff6"/>
+    <path d="M170 185H191V224H170Z" fill="#663438"/>
+    <g fill="url(#fir)" stroke="#073c42" stroke-width="5" stroke-linejoin="round">
+      <path d="M147 154Q139 178 115 199Q177 223 243 199Q221 179 210 154Z"/>
+      <path d="M161 115Q145 146 128 161Q179 182 230 161Q208 137 198 115Z"/>
+      <path d="M179 76Q164 107 142 127Q179 143 216 127Q193 102 179 76Z"/>
+    </g>
+    <g fill="none" stroke="#f1fbff" stroke-width="7" stroke-linecap="round">
+      <path d="M118 198Q130 186 134 179M131 160L144 146M145 126L158 111"/>
+      <path d="M205 115L214 126M218 149L227 160M227 184L240 198"/>
+    </g>
+    <path d="M145 181Q179 197 216 175M156 140Q181 157 204 143" fill="none" stroke="#ffce58" stroke-width="5"/>
+    <g fill="#ff4456" stroke="#a11939" stroke-width="2">
+      <circle cx="173" cy="118" r="7"/><circle cx="194" cy="152" r="8"/>
+      <circle cx="156" cy="186" r="8"/>
+    </g>
+    <g fill="#fff3a3">
+      <circle cx="161" cy="145" r="5"/><circle cx="201" cy="187" r="6"/>
+      <circle cx="189" cy="111" r="4"/>
+    </g>
+    <circle cx="179" cy="72" r="43" fill="url(#halo)"/>
+    <path d="M179 48 186 64 204 66 190 78 194 96 179 87 163 96 167 78 153 66 171 64Z" fill="url(#brass)" stroke="#fff4ae" stroke-width="3" stroke-linejoin="round"/>
+    <path fill="#d6eaff" d="M0 232Q54 215 112 234T256 224V256H0Z"/>
+  </g>
+</svg>
